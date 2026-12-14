@@ -1,0 +1,9 @@
+streamlit>=1.50
+yfinance
+plotly
+pandas
+numpy
+scipy
+feedparser
+requests
+tzdata
